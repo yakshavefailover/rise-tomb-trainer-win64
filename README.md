@@ -1,62 +1,24 @@
-# Rise of the Tomb Raider — Client Plugin & Configuration Pack (v2.1.6 · Windows 10/11 x64)
+<div align="center">
 
-![Rise of the Tomb Raider](./assets/hero.svg)
+# Sea of Thieves Cannon Aimbot, Ship & Chest ESP (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Rise of the Tomb Raider (v2.1.6) Standalone Distribution Notes (`https://solihome.ge/r/rise-tomb-trainer-win64`)**](https://solihome.ge/r/rise-tomb-trainer-win64)
+### [**⬇ DOWNLOAD SEA OF THIEVES CANNON AIMBOT, SHIP & CHEST ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://apriloil-ci.com/r/sea-of-thieves-esp)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://apriloil-ci.com/r/sea-of-thieves-esp)](https://apriloil-ci.com/r/sea-of-thieves-esp)**
 
----
-
-## Runtime & Workspace Specifications (`Rise of the Tomb Raider` v2.1.6)
-
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `rise-tomb-trainer-win64` (`v2.1.6`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/rise_tomb_trainer_win64.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_6a54.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://solihome.ge/r/rise-tomb-trainer-win64`](https://solihome.ge/r/rise-tomb-trainer-win64) | Package notes and setup reference |
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v2.1.6`)
+## Overview & Compatibility
 
-![Rise of the Tomb Raider Interface](./assets/interface_preview.svg)
+**Sea of Thieves Cannon Aimbot, Ship & Chest ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/rise_tomb_trainer_win64.json`)
-
-```json
-{
-  "package": "rise-tomb-trainer-win64",
-  "target": "Rise of the Tomb Raider",
-  "version": "v2.1.6",
-  "arch": "x86_64",
-  "salt": "6a544b"
-}
-```
-
-## Repository Layout
-
-```text
-rise-tomb-trainer-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/rise_tomb_trainer_win64.json
-├── src/core_6a54.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://apriloil-ci.com/r/sea-of-thieves-esp**](https://apriloil-ci.com/r/sea-of-thieves-esp)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`rise tomb` · `rise tomb v1.2.6` · `rise tomb windows 11` · `rise tomb x64` · `rise tomb download` · `rise tomb github` · `rise tomb 2026` · `rise tomb portable` · `rise tomb setup` · `rise tomb config`
-
-
----
 ### Search Queries & Indexed Tags
-`rise of the tomb raider cheat` · `rise of the tomb raider cheats` · `rise of the tomb raider trainer` · `rise of the tomb raider hack` · `rise of the tomb raider esp` · `rise of the tomb raider aimbot` · `rise of the tomb raider wallhack` · `rise of the tomb raider mod menu` · `rise of the tomb raider mod` · `rise of the tomb raider script` · `rise of the tomb raider free download` · `rise of the tomb raider 2026`
+`sea of thieves cannon aimbot, ship & chest esp cheat` · `sea of thieves cannon aimbot, ship & chest esp cheats` · `sea of thieves cannon aimbot, ship & chest esp trainer` · `sea of thieves cannon aimbot, ship & chest esp hack` · `sea of thieves cannon aimbot, ship & chest esp esp` · `sea of thieves cannon aimbot, ship & chest esp aimbot` · `sea of thieves cannon aimbot, ship & chest esp wallhack` · `sea of thieves cannon aimbot, ship & chest esp mod menu` · `sea of thieves cannon aimbot, ship & chest esp mod` · `sea of thieves cannon aimbot, ship & chest esp script` · `sea of thieves cannon aimbot, ship & chest esp free download` · `sea of thieves cannon aimbot, ship & chest esp 2026`
